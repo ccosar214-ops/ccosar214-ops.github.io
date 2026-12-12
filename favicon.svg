@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Side Dalış ve Tekne">
+  <rect width="64" height="64" rx="14" fill="#0E7C86"/>
+  <g fill="none" stroke="#F7F1E7" stroke-width="2.6" stroke-linecap="round">
+    <path d="M13 39c4 0 4-3.6 8-3.6s4 3.6 8 3.6 4-3.6 8-3.6 4 3.6 8 3.6 4-3.6 6-3.6"/>
+    <path d="M32 17v20M32 37c0 4.4-3 7.4-6.8 7.4-2.7 0-4.8-1.6-5.5-3.8M32 37c0 4.4 3 7.4 6.8 7.4 2.7 0 4.8-1.6 5.5-3.8"/>
+  </g>
+  <circle cx="32" cy="15.5" r="2.6" fill="#C9A227"/>
+</svg>
